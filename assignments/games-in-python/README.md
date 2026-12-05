@@ -1,19 +1,43 @@
 
-# 🎮 Hangman Game Challenge
+# 📘 Assignment: Hangman Game
 
-Build the classic word-guessing game using Python strings, loops, and user input.
+## 🎯 Objective
 
-## � What You'll Build
+Build a Hangman word-guessing game using Python strings, loops, conditionals, random selection, and user input.
 
-Create a Hangman game where players guess letters to reveal a hidden word before running out of attempts.
+## 📝 Tasks
 
-**Skills practiced:** String manipulation, loops, conditionals, random selection
+### 🛠️ Set Up the Game
 
-## ✅ Must Have's
+#### Description
+Create a Python program that prepares a hidden word and an initial game state for the player.
 
-Your game must:
-- Randomly select words from a predefined list
-- Accept letter guesses and show current progress (_ _ _ format)
-- Track incorrect guesses remaining
-- End when word is guessed or attempts exhausted
-- Display win/lose messages
+#### Requirements
+Completed program should:
+
+- Store at least 10 words in a predefined list.
+- Randomly select one word from the list for each game.
+- Give the player 6 incorrect guesses before the game ends.
+- Display the hidden word with an underscore for each unguessed letter.
+- Display the number of guesses remaining before each guess.
+
+### 🛠️ Implement Guessing and Game Results
+
+#### Description
+Add an input loop that accepts letter guesses, updates the displayed word, and determines whether the player wins or loses.
+
+#### Requirements
+Completed program should:
+
+- Prompt the player to enter one letter at a time.
+- Convert guesses to lowercase and ignore case differences.
+- Reveal every occurrence of a correctly guessed letter.
+- Show all incorrectly guessed letters and reduce the guesses remaining for each incorrect guess.
+- End when every letter in the word is revealed or no guesses remain.
+- Display a clear winning message containing the word or a clear losing message containing the word.
+- Example progress:
+  ```text
+  Word: p _ t h _ n
+  Incorrect guesses: a, e
+  Guesses remaining: 4
+  ```
