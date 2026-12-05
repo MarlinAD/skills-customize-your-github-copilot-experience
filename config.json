@@ -77,6 +77,13 @@
           "type": "txt"
         }
       ]
+    },
+    {
+      "id": "python-in-games-2",
+      "title": "Auto-Scrolling Jump Game",
+      "description": "Build a simple Python Pygame where the player jumps over automatically scrolling obstacles.",
+      "path": "assignments/python-in-games-2",
+      "dueDate": "2026-12-12"
     }
   ]
 }
